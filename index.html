@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient — Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконки -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header class="header">
+        <div class="logo">🏛️ Ancient</div>
+        <nav class="nav">
+            <a href="#services">Услуги</a>
+            <a href="#calculator">Калькулятор</a>
+            <a href="#pricing">Тарифы</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+        <a href="#contact" class="btn btn-outline">Связаться</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Создаем цифровые продукты, которые работают</h1>
+            <p>От идеи до готового решения. Разрабатываем современные веб-интерфейсы, настраиваем аналитику и помогаем вашему бизнесу расти в онлайне.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Обсудить проект</a>
+                <a href="#services" class="btn btn-secondary">Наши услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features" id="features">
+        <h2>Почему выбирают нас</h2>
+        <div class="grid-4">
+            <div class="card">
+                <i class="fas fa-bolt icon"></i>
+                <h3>Скорость</h3>
+                <p>Используем современный стек. Ваши сайты будут летать.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-paint-brush icon"></i>
+                <h3>Дизайн</h3>
+                <p>Чистый и понятный интерфейс без визуального шума.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-headset icon"></i>
+                <h3>Поддержка</h3>
+                <p>Не бросаем клиентов после сдачи проекта. Всегда на связи.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-shield-alt icon"></i>
+                <h3>Надежность</h3>
+                <p>Чистый код, покрытый тестами и проверенный временем.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+        <h2>Наши услуги</h2>
+        <div class="grid-2">
+            <div class="service-card">
+                <h3>Веб-разработка</h3>
+                <p>Создание лендингов, корпоративных сайтов и сложных веб-приложений (SPA).</p>
+            </div>
+            <div class="service-card">
+                <h3>UI/UX Дизайн</h3>
+                <p>Проектирование удобных интерфейсов, создание прототипов и вайрфреймов.</p>
+            </div>
+            <div class="service-card">
+                <h3>Интеграции и API</h3>
+                <p>Подключение CRM, платежных систем и сторонних сервисов к вашему проекту.</p>
+            </div>
+            <div class="service-card">
+                <h3>Оптимизация</h3>
+                <p>Ускорение загрузки сайтов, SEO-аудит и исправление ошибок.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="calculator" id="calculator">
+        <h2>Рассчитайте стоимость проекта</h2>
+        <div class="calc-box">
+            <div class="calc-group">
+                <label>Тип проекта</label>
+                <select id="calc-type">
+                    <option value="30000">Лендинг (от 30 000 ₽)</option>
+                    <option value="80000">Корпоративный сайт (от 80 000 ₽)</option>
+                    <option value="150000">Интернет-магазин (от 150 000 ₽)</option>
+                </select>
+            </div>
+            <div class="calc-group">
+                <label>Дизайн</label>
+                <select id="calc-design">
+                    <option value="0">Шаблонный (Включен)</option>
+                    <option value="40000">Индивидуальный (+ 40 000 ₽)</option>
+                </select>
+            </div>
+            <div class="calc-group">
+                <label>Доп. услуги</label>
+                <select id="calc-extra">
+                    <option value="0">Нет</option>
+                    <option value="5000">Настройка аналитики (+ 5 000 ₽)</option>
+                    <option value="15000">SEO-оптимизация (+ 15 000 ₽)</option>
+                </select>
+            </div>
+            <div class="calc-total">
+                Итого: <strong id="total-price">30 000 ₽</strong>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">Оставить заявку</button>
+        </div>
+    </section>
+
+    <!-- Тарифы -->
+    <section class="pricing" id="pricing">
+        <h2>Прозрачные тарифы</h2>
+        <div class="grid-3">
+            <div class="price-card">
+                <h3>Базовый</h3>
+                <div class="price">30 000 ₽</div>
+                <ul>
+                    <li>До 3 страниц</li>
+                    <li>Шаблонный дизайн</li>
+                    <li>Адаптивная верстка</li>
+                    <li>Срок: 2 недели</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Выбрать</a>
+            </div>
+            <div class="price-card popular">
+                <div class="badge">Хит продаж</div>
+                <h3>Оптимальный</h3>
+                <div class="price">80 000 ₽</div>
+                <ul>
+                    <li>До 10 страниц</li>
+                    <li>Адаптивный дизайн</li>
+                    <li>Кроссбраузерная верстка</li>
+                    <li>Срок: 1 месяц</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Выбрать</a>
+            </div>
+            <div class="price-card">
+                <h3>Премиум</h3>
+                <div class="price">Индивидуально</div>
+                <ul>
+                    <li>Без ограничений</li>
+                    <li>Уникальный UI/UX</li>
+                    <li>Интеграции и API</li>
+                    <li>Срок: от 2 месяцев</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Связаться</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>Сколько времени занимает разработка сайта?</h3>
+                <p>Базовый лендинг — от 1 до 2 недель. Корпоративный сайт или интернет-магазин — от 1 месяца.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Вы работаете по договору?</h3>
+                <p>Да, мы всегда заключаем официальный договор. Оплата в два этапа: предоплата 50% и остаток после сдачи.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Что если мне нужны правки после сдачи?</h3>
+                <p>В течение 14 дней после сдачи проекта мы бесплатно исправляем ошибки.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <h2>Оставьте заявку</h2>
+        <p>Заполните форму, и мы свяжемся с вами в течение 15 минут.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Заявка отправлена! Мы свяжемся с вами.');">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Email или Телефон" required>
+            <textarea placeholder="Расскажите о вашем проекте" rows="4"></textarea>
+            <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </form>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <div class="logo">🏛️ Ancient</div>
+                <p>Разрабатываем цифровые продукты с 2020 года.</p>
+            </div>
+            <div>
+                <h4>Навигация</h4>
+                <a href="#services">Услуги</a>
+                <a href="#calculator">Калькулятор</a>
+                <a href="#pricing">Тарифы</a>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>hello@ancient-site.ru</p>
+                <p>+7 (999) 123-45-67</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Ancient. Все права защищены.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
